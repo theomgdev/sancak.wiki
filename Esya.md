@@ -1,4 +1,6 @@
-<!-- sancak:7b11a86a51621d61564b4f17198c271c2a7c819eeb1d7b40159e5e15d23b0ccf -->
+<!-- sancak:fb3fe5136fdfb96ba19453bc0f644cadaeadfc29ead5bbb34058c34190c61d7d -->
+# Eşya ve ağırlık cetveli
+
 Katalog bedeli ve ağırlığı. Siparişle üretilen parçaların özellikleri seçimine bağlıdır.
 
 ## Tek el

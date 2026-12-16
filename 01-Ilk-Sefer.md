@@ -1,4 +1,6 @@
-<!-- sancak:333838b70f8694889ea865ae849d16a76aece351fa269ce3a764d484168b0018 -->
+<!-- sancak:edccd38ce4b761c3ce273b253c86a554cc383fe3ae35f39b0c0b10dabce7c941 -->
+# İlk sefer ve kumandalar
+
 ## Kapıdaki ilk sabah
 
 Karakterini ve yolunu seç. Destan öğrenirken daha hafif ücret ve kayıp getirir. Olağan temel dengeyi verir. Demir’de ilk birkaç günün masrafını kenarda tut. Ayrıntılar [Zorluklar, taktik kartları ve turnuva](https://github.com/theomgdev/sancak/wiki/Meydan) sayfasında.

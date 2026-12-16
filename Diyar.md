@@ -1,4 +1,6 @@
-<!-- sancak:9efcae5011735393849f968346c38f490d61a2888c577962e3544264b2278e62 -->
+<!-- sancak:6ea0ef34b898e9d938fc6607da417096f3f3c4b16e61f0731120fcb48bab4ce1 -->
+# Diyarın kurumları
+
 ## Fermanlar
 
 | Yasa | Sonuç |

@@ -1,4 +1,6 @@
-<!-- sancak:f5c0ee7216b88504ea36ed46543effa2b778e92337d5db5b89c12e1b8cebb4a1 -->
+<!-- sancak:c3a174ad54e63098702a4752d12367e41765d74e6e5811748ded566bbd73689c -->
+# Yollar, hanlar ve keşif
+
 ## Yola çıkmadan
 
 Hız düşerse önce yük, sürü, yaralılar ve araziye bak. Mevsim, hava ve yol ağı aynı mesafeyi farklı sürelerde geçirtebilir. Yeni diyarlara yürüdükçe çevren oluşur. Tohum coğrafyayı belirler. Sonraki kararlar ticareti, sahipliği ve yolları değiştirir.

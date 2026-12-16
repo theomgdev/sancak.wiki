@@ -1,4 +1,6 @@
-<!-- sancak:7187e79995e67df35ceb4a36243274bc38a9c20026b8139871860e526b448be6 -->
+<!-- sancak:999274dda06835e4e35574ab02d72f5fa3ec839064883d073d67dc3a4a93b5d0 -->
+# Geliştirici için kod haritası
+
 Bir kuralın kaynağına gitmek için modül adına tıkla. Aynı isimli arayüz ve doğrudan içe aktaran testler varsa sağda görünür. Tam doğrulama için [QA el kitabı](https://github.com/theomgdev/sancak/blob/main/docs/qa/README.md).
 
 | Simülasyon | Arayüz | İlgili testler |

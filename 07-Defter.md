@@ -1,4 +1,6 @@
-<!-- sancak:0b435a9c43f0448e8196304e992f91f9e7808baf03d04132bef2be30064a567c -->
+<!-- sancak:fd177f245f17550460d0828dc3401e8d0dd7bb17b440db80add63f15e922e34d -->
+# Sancak defterinin yirmi yaprağı
+
 **B** ile aç. Önce bulunduğun yeri ve yanında olan kişileri kontrol et. Kişi yolda, kervanda veya esirse teklif beklemeye alınabilir. Bir haneye ya da şehre bağlı işler, o yer el değiştirdiğinde yeniden değerlendirilir.
 
 | Yaprak | Hangi soruya cevap verir? |

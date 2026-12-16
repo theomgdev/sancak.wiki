@@ -1,4 +1,6 @@
-<!-- sancak:037f713896a96ebbc24616310aefacfe03e764f22de5257d2449c5e0c9cb43bf -->
+<!-- sancak:eb4c2869246ad21f0d34c4a38e943a5b5e16330b49225c75d5f0bbbcc6aec156 -->
+# Birlikler ve terfi yolları
+
 Ücret ve tecrübe katalog değerleridir. Son sütun bir sonraki seçenekleri gösterir. Özel birlikler için ilgili defter sayfasına da bak.
 
 ## Bozkır

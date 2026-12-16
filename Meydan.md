@@ -1,4 +1,6 @@
-<!-- sancak:27903295e25a659d6210480ff0b707e953ab48d9efc7279eb6060685af86ea6d -->
+<!-- sancak:ee301a5973f9c9ba551fadbd5b9b2f141ec9639f88468dd9c09aacf873f57bbd -->
+# Zorluklar, taktik kartları ve turnuva
+
 | Yol | Hasar çarpanı | Ücret çarpanı | Etkisi |
 | --- | --- | --- | --- |
 | Destan | 0.7 | 0.85 | Adamların savaşta daha az yara alır, ücretler hafiftir, yollarda pusu kuranlar daha çekingendir. |

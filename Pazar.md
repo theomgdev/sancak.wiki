@@ -1,4 +1,6 @@
-<!-- sancak:6b019758ee30bb3c54cbbb35b044b1135b2a6fdbe04da27c82e24818f39c974d -->
+<!-- sancak:46de4e2d0208081af1d34469d432430083686c5fa40989fb8808e6160e67caa2 -->
+# Pazar cetveli ve imalat
+
 Taban fiyat altın, ağırlık birim başına kg. Arz, talep, mevsim ve pazarlık satış sonucunu değiştirir. Son sözü alışveriş ekranındaki miktar ve toplam söyler.
 
 | Mal | Taban | Kg | Gıda değeri | Tanım |

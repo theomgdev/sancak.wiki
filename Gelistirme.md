@@ -1,4 +1,6 @@
-<!-- sancak:2407614a5330aa6d54d3726741cc5cc55104c0c983f1846ef52ba390e905205a -->
+<!-- sancak:0d6fdb207c202466a062766e3d80ce76f8d1516c57ff575f4719095953eb9d5c -->
+# Geliştirme, test ve Wiki yayını
+
 ## İlk değişiklik
 
 Depoyu klonla, kök dizinde `python -m http.server 8000 --bind 127.0.0.1` çalıştır. [Oyunu yerelde aç](http://127.0.0.1:8000/?dev=1). Geliştirme adresini canlı oyundan ayrı tut. Önceden önbelleğe alınmış bir yerel sürüm varsa yeni bir port kullan. Oyun tarayıcıda statik ES modülleriyle çalışır.

@@ -1,4 +1,6 @@
-<!-- sancak:3b7f7968a3c896a18ee78b4da1b960605e0da1c2b674c8d6ee4808e9280107a4 -->
+<!-- sancak:486724b0bc3ca2e8f5e9942453d8908859117e191bdf421d679c6fdfacf4a21e -->
+# Hanedan, evlilik, çocuklar ve miras
+
 ## Aynı ocağa giden iki yol
 
 Sohbetle yakınlaştığın kişiyle evlilik konuşabilir veya **L → Hanedan** üzerinden uygun bir hane üyesi için görücü gönderebilirsin. İki tarafın da en az 18 yaşında, hayatta, hür ve evlenmeye uygun olması gerekir. Yakın akrabalık, mevcut eş, esaret, bir kaleyi yönetmek veya faal bir askerî görev adayın listede görünmesini engelleyebilir.

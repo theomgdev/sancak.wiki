@@ -1,4 +1,6 @@
-<!-- sancak:fe1b3ed75d22412ad4532ee643493195b53cab38f3aa7ab48ce3131a5738a16f -->
+<!-- sancak:4226f9694be9f9acd67fcdb3c77f8c998645fd56610414ecefef2a696e2c3f39 -->
+# Kayıt, cihaz değiştirme ve çevrimdışı oyun
+
 ## İnternet kesilmeden önce
 
 Oyunu HTTPS üzerinden aç. **Yedekler** içinde **Çevrimdışı oynamaya hazır** yazısını bekle. Aynı cihaz, tarayıcı profili ve adresten tekrar aç. Kurulum isteğe bağlıdır. Uygulama ayrı depolama kullanıyorsa bu kontrolü uygulamanın içinde de yap. Güncelleme bildirimi geldiğinde kaydı kontrol et, açık tüm oyun pencerelerini kapat ve oyunu yeniden aç.

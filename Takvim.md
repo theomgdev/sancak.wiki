@@ -1,4 +1,6 @@
-<!-- sancak:72875c3110480842f43f10675c9cd66eafdb0c892710927b96160a0a8996e464 -->
+<!-- sancak:744830073ba85be3350f2dd21075f71fc06b0d1951c8ec5a17445de37a4eee56 -->
+# Takvim, kültürler ve inanç
+
 Bir yıl 84 gün. Bayramın başlangıcı kendi mevsiminin günüdür. Her şehirde ayrıca haftalık pazar kurulur.
 
 ## Bozkır · Gök Yolu

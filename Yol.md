@@ -1,4 +1,6 @@
-<!-- sancak:f8613e76eeff201b6a7375fb2e69c8056d6b7af320b8004653195e6317798969 -->
+<!-- sancak:9f1d81bea193483e17e964852ac6e9ca1ac38d0d564b62537c236cd99a9adea1 -->
+# Keşifler, gemiler ve eğitim
+
 | İz | Hüner | Eylem |
 | --- | --- | --- |
 | Harabe | Mühendislik | Taşçı işaretlerini kopyala |

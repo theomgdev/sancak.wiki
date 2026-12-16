@@ -1,4 +1,6 @@
-<!-- sancak:c97bf361f91601d0edc670fa1e9811d7e0589d6a17a8db86fb068862fb3f8598 -->
+<!-- sancak:4eef2310fe1fcb2998fde77d22f9c555c4b6ba3d217fe36aff2f7ebe0cdf5297 -->
+# English quick start
+
 ## Your first three stops
 
 1. Visit the nearby town. Keep a reserve for wages and food. Check how many days of supplies your company has before recruiting. The Story, standard and hardest paths have different upkeep and damage multipliers. See [Zorluklar, taktik kartları ve turnuva](https://github.com/theomgdev/sancak/wiki/Meydan) for their values.

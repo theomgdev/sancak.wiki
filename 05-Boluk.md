@@ -1,4 +1,6 @@
-<!-- sancak:88c55985a734353c9da5b347ae3b0c82c33b9ee14ec5bbdb761ffacf5907636a -->
+<!-- sancak:88b2f6401209daa7f03437c8c3cf63eb9d02c1eb4766b7d7eba97d9e031230f5 -->
+# Bölük, yoldaş ve meydan
+
 ## İlk terfiden orduya
 
 **P** ile sağlam ve yaralıları ayır. Birlik bir sonraki kademeye hazır görünse de ücretini, gereken malı ve terfi sonrası maaşı denetle. Her birlik türünün ilerleyişi [Birlikler ve terfi yolları](https://github.com/theomgdev/sancak/wiki/Birlikler) sayfasında. **C** üzerinden hüner, odak ve nitelikleri birlikte planla. [Hüner ve meziyet seçimleri](https://github.com/theomgdev/sancak/wiki/Hunerler) aynı eşikteki alternatifleri gösterir.

@@ -1,4 +1,6 @@
-<!-- sancak:b2ad1503dfe880801b1db7325186c7db1a24e9821f66c3f571c5053ebb3e2332 -->
+<!-- sancak:9b3e8ec2bf6d8214355dd0e72dde7b101063232c61f1c392501da8d36292f644 -->
+# Hüner ve meziyet seçimleri
+
 Her eşikte aynı satırdaki iki seçenekten birini seç. İki sütunda yazan etkileri birlikte toplama.
 
 ## Tek El · Bilek

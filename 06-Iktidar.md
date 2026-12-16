@@ -1,4 +1,6 @@
-<!-- sancak:029fa26b4716b0f4d554250603887e03d43f0230aa8ceb43a74836d1a79e614e -->
+<!-- sancak:15a5a360b417467f9fb47ac1e4e1f158044d091c51b7c8f1f1dffa7b2ce72f8a -->
+# Tımar, divan ve saltanat
+
 ## Hangisini kuruyorsun?
 
 | Hedef | İlk koşullar | Ne sağlar? |

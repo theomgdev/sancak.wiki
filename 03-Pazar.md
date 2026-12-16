@@ -1,4 +1,6 @@
-<!-- sancak:f53460cdd4e4a46bb676aea895ed220ce80b795effcee98b801ea319411b4ac1 -->
+<!-- sancak:dfb28672414bd634e692b85557b6e221df3dd48eca8b1ff47774fd6dd9e6a1cc -->
+# Çarşı, üretim ve nakit akışı
+
 ## Bir sefer gerçekten kârlı mı?
 
 Bir köyden 8 çuvalı 10’ar altına alıp 13’e sattığını varsay. Brüt fark 24 altın. Fazladan iki günlük yol 18 altın tutarsa geriye 6 kalır. Fiyatı ilk çuval üzerinden çarpmak yanıltır. Büyük alışverişlerde **toplam bedeli** kontrol et. Stok değiştikçe sonraki birimin fiyatı da değişebilir.

@@ -1,4 +1,6 @@
-<!-- sancak:1cc7844137be2a45f1ff4d905dc89221254755f2f34f9626dedd1c581eafefcd -->
+<!-- sancak:0c51497e98db127a2c06812c465b566d971ff4ae078de9ad39e9f130a58d9afe -->
+# Sancak • Sefer rehberi
+
 [Oyuna gir](https://theomgdev.github.io/sancak/) · [English quick start](https://github.com/theomgdev/sancak/wiki/English) · [Soru sor](https://github.com/theomgdev/sancak/discussions/categories/q-a)
 
 İlk gününde kısa bir yol seç. Pazarın hesabını, bölüğünün erzağını ve bir sonraki durağı birlikte düşün. Bu defterde kararın nedenlerini, tablolarda geçerli oyun değerlerini bulabilirsin.
