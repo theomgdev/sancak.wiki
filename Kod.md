@@ -1,4 +1,4 @@
-<!-- sancak:aba58f725124a7fd6f6810fd8e3776a4a124a2277ee4191de885bbd1659e5b6f -->
+<!-- sancak:fff559b676748b5b5a79d00072c37f99af3708af68d8ff721e2a31ce765acf9c -->
 # Geliştirici için kod haritası
 
 Bir kuralın kaynağına gitmek için modül adına tıkla. Aynı isimli arayüz ve doğrudan içe aktaran testler varsa sağda görünür. Tam doğrulama için [QA el kitabı](https://github.com/theomgdev/sancak/blob/main/docs/qa/README.md).
@@ -35,7 +35,7 @@ Bir kuralın kaynağına gitmek için modül adına tıkla. Aynı isimli arayüz
 | [enlist.js](https://github.com/theomgdev/sancak/blob/main/src/sim/enlist.js) | — | [enlist](https://github.com/theomgdev/sancak/blob/main/tests/enlist.test.mjs) |
 | [expedition.js](https://github.com/theomgdev/sancak/blob/main/src/sim/expedition.js) | [UI](https://github.com/theomgdev/sancak/blob/main/src/ui/expedition.js) | [expedition](https://github.com/theomgdev/sancak/blob/main/tests/expedition.test.mjs) · [qaTradeRealm](https://github.com/theomgdev/sancak/blob/main/tests/qaTradeRealm.test.mjs) |
 | [explore.js](https://github.com/theomgdev/sancak/blob/main/src/sim/explore.js) | [UI](https://github.com/theomgdev/sancak/blob/main/src/ui/explore.js) | [explore](https://github.com/theomgdev/sancak/blob/main/tests/explore.test.mjs) |
-| [faith.js](https://github.com/theomgdev/sancak/blob/main/src/sim/faith.js) | — | [faith](https://github.com/theomgdev/sancak/blob/main/tests/faith.test.mjs) |
+| [faith.js](https://github.com/theomgdev/sancak/blob/main/src/sim/faith.js) | — | [faith](https://github.com/theomgdev/sancak/blob/main/tests/faith.test.mjs) · [venues-ux](https://github.com/theomgdev/sancak/blob/main/tests/venues-ux.test.mjs) |
 | [feast.js](https://github.com/theomgdev/sancak/blob/main/src/sim/feast.js) | — | [feast](https://github.com/theomgdev/sancak/blob/main/tests/feast.test.mjs) · [qa_fixes](https://github.com/theomgdev/sancak/blob/main/tests/qa_fixes.test.mjs) |
 | [fief.js](https://github.com/theomgdev/sancak/blob/main/src/sim/fief.js) | [UI](https://github.com/theomgdev/sancak/blob/main/src/ui/fief.js) | [fief](https://github.com/theomgdev/sancak/blob/main/tests/fief.test.mjs) · [qaTradeRealm](https://github.com/theomgdev/sancak/blob/main/tests/qaTradeRealm.test.mjs) |
 | [fishery.js](https://github.com/theomgdev/sancak/blob/main/src/sim/fishery.js) | [UI](https://github.com/theomgdev/sancak/blob/main/src/ui/fishery.js) | [fishery](https://github.com/theomgdev/sancak/blob/main/tests/fishery.test.mjs) · [qaTradeRealm](https://github.com/theomgdev/sancak/blob/main/tests/qaTradeRealm.test.mjs) |
@@ -74,7 +74,7 @@ Bir kuralın kaynağına gitmek için modül adına tıkla. Aynı isimli arayüz
 | [standing.js](https://github.com/theomgdev/sancak/blob/main/src/sim/standing.js) | — | [camp](https://github.com/theomgdev/sancak/blob/main/tests/camp.test.mjs) · [standing](https://github.com/theomgdev/sancak/blob/main/tests/standing.test.mjs) |
 | [strain.js](https://github.com/theomgdev/sancak/blob/main/src/sim/strain.js) | — | [strain](https://github.com/theomgdev/sancak/blob/main/tests/strain.test.mjs) |
 | [tales.js](https://github.com/theomgdev/sancak/blob/main/src/sim/tales.js) | [UI](https://github.com/theomgdev/sancak/blob/main/src/ui/tales.js) | [tales](https://github.com/theomgdev/sancak/blob/main/tests/tales.test.mjs) |
-| [tavern.js](https://github.com/theomgdev/sancak/blob/main/src/sim/tavern.js) | [UI](https://github.com/theomgdev/sancak/blob/main/src/ui/tavern.js) | [loft](https://github.com/theomgdev/sancak/blob/main/tests/loft.test.mjs) · [tavern](https://github.com/theomgdev/sancak/blob/main/tests/tavern.test.mjs) |
+| [tavern.js](https://github.com/theomgdev/sancak/blob/main/src/sim/tavern.js) | [UI](https://github.com/theomgdev/sancak/blob/main/src/ui/tavern.js) | [loft](https://github.com/theomgdev/sancak/blob/main/tests/loft.test.mjs) · [tavern](https://github.com/theomgdev/sancak/blob/main/tests/tavern.test.mjs) · [venues-ux](https://github.com/theomgdev/sancak/blob/main/tests/venues-ux.test.mjs) |
 | [time.js](https://github.com/theomgdev/sancak/blob/main/src/sim/time.js) | — | [time](https://github.com/theomgdev/sancak/blob/main/tests/time.test.mjs) |
 | [tourney.js](https://github.com/theomgdev/sancak/blob/main/src/sim/tourney.js) | — | [circuit](https://github.com/theomgdev/sancak/blob/main/tests/circuit.test.mjs) · [qaRealmField](https://github.com/theomgdev/sancak/blob/main/tests/qaRealmField.test.mjs) · [tourney](https://github.com/theomgdev/sancak/blob/main/tests/tourney.test.mjs) · [tourneyVisual](https://github.com/theomgdev/sancak/blob/main/tests/tourneyVisual.test.mjs) |
 | [unrest.js](https://github.com/theomgdev/sancak/blob/main/src/sim/unrest.js) | — | [politics](https://github.com/theomgdev/sancak/blob/main/tests/politics.test.mjs) |
