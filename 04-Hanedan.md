@@ -1,4 +1,4 @@
-<!-- sancak:486724b0bc3ca2e8f5e9942453d8908859117e191bdf421d679c6fdfacf4a21e -->
+<!-- sancak:08b87e98aeee2aeb4bc594adcb76d5725c3f06d6023e4fe244176b4b2ec750ef -->
 # Hanedan, evlilik, çocuklar ve miras
 
 ## Aynı ocağa giden iki yol
@@ -21,8 +21,8 @@ Tarihler gebeliğin başlangıcından sayılır. Oyuncunun anne veya baba olduğ
 
 ## Veliaht yetiştirmek
 
-- Hür bir çocuğa **Usta tut**. Bir yıllık ders 120 altın. Her mevsim iki hüner de üçer puan kazanır. Eğitim sınırı 90. Okulları [Keşifler, gemiler ve eğitim](https://github.com/theomgdev/sancak/wiki/Yol) tablosundan karşılaştır. Esaret dersi erteler.
+- Altı yaşını doldurmuş hür bir çocuğa **Usta tut**. Bir yıllık ders 120 altın. Her mevsim iki hüner de üçer puan kazanır. Eğitim sınırı 90. Okulları [Keşifler, gemiler ve eğitim](https://github.com/theomgdev/sancak/wiki/Yol) tablosundan karşılaştır. Esaret dersi erteler.
 - Hür aile üyeleri 16 yaşından itibaren veraset adayı olabilir. **Veliaht ilan et** öncelik verir. Ölümde son seçimi uygun adaylar arasından yaparsın. Aday kalmadıysa o hanedanın hikâyesi bitebilir.
-- **B → Vakanüvis** ile kuşakların kaydına bak. **Yadigâr** sayfasında aile hatırasını takip et. **Kan ve vefa** iki hanenin geçmişini bugünkü ilişkilerle birlikte okumaya yarar. Bir kararı geri almak istiyorsan önceden dışarıya yedek al.
+- **B → Vakanüvis** ile kuşakların, nikâhların ve kendi çocuklarının doğum kayıtlarına bak. **Yadigâr** sayfasında aile hatırasını takip et. **Kan ve vefa** iki hanenin geçmişini bugünkü ilişkilerle birlikte okumaya yarar. Bir kararı geri almak istiyorsan önceden dışarıya yedek al.
 
 **Oyun kodu** · [dynasty](https://github.com/theomgdev/sancak/blob/main/src/sim/dynasty.js) · [calendar](https://github.com/theomgdev/sancak/blob/main/src/sim/calendar.js) · [player](https://github.com/theomgdev/sancak/blob/main/src/sim/player.js) · [annals](https://github.com/theomgdev/sancak/blob/main/src/sim/annals.js) · [attire](https://github.com/theomgdev/sancak/blob/main/src/sim/attire.js) · [lineage](https://github.com/theomgdev/sancak/blob/main/src/ui/lineage.js) · [household](https://github.com/theomgdev/sancak/blob/main/src/ui/household.js)

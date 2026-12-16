@@ -1,4 +1,4 @@
-<!-- sancak:0c51497e98db127a2c06812c465b566d971ff4ae078de9ad39e9f130a58d9afe -->
+<!-- sancak:8e415d15f83db5b6f24d32258f8f58faed760b9b68ad8a702666b6536f6afc1c -->
 # Sancak • Sefer rehberi
 
 [Oyuna gir](https://theomgdev.github.io/sancak/) · [English quick start](https://github.com/theomgdev/sancak/wiki/English) · [Soru sor](https://github.com/theomgdev/sancak/discussions/categories/q-a)
@@ -15,6 +15,8 @@
 - [Tımar, divan ve saltanat](https://github.com/theomgdev/sancak/wiki/06-Iktidar)
 - [Sancak defterinin yirmi yaprağı](https://github.com/theomgdev/sancak/wiki/07-Defter)
 - [Kayıt, cihaz değiştirme ve çevrimdışı oyun](https://github.com/theomgdev/sancak/wiki/08-Kayit)
+- [İtibar, söylenti ve yoldaş dilekleri](https://github.com/theomgdev/sancak/wiki/09-Soz)
+- [Ustalık yolu ve mal hesabı](https://github.com/theomgdev/sancak/wiki/10-Atolye)
 - [English quick start](https://github.com/theomgdev/sancak/wiki/English)
 - [Geliştirme, test ve Wiki yayını](https://github.com/theomgdev/sancak/wiki/Gelistirme)
 

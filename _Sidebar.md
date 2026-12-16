@@ -1,4 +1,4 @@
-<!-- sancak:38550487c0a0baa78ec6099e89665f9bd22efee8e1fe14669e13de1fe52f3332 -->
+<!-- sancak:a25799a354b93aa6f9d4ee1ebb94054839347e2ec006d37b5ede32b1c90e9351 -->
 [Sancak](https://github.com/theomgdev/sancak/wiki/Home)
 
 ## Oyuncu rehberi
@@ -11,6 +11,8 @@
 - [Tımar, divan ve saltanat](https://github.com/theomgdev/sancak/wiki/06-Iktidar)
 - [Sancak defterinin yirmi yaprağı](https://github.com/theomgdev/sancak/wiki/07-Defter)
 - [Kayıt, cihaz değiştirme ve çevrimdışı oyun](https://github.com/theomgdev/sancak/wiki/08-Kayit)
+- [İtibar, söylenti ve yoldaş dilekleri](https://github.com/theomgdev/sancak/wiki/09-Soz)
+- [Ustalık yolu ve mal hesabı](https://github.com/theomgdev/sancak/wiki/10-Atolye)
 - [English quick start](https://github.com/theomgdev/sancak/wiki/English)
 - [Geliştirme, test ve Wiki yayını](https://github.com/theomgdev/sancak/wiki/Gelistirme)
 

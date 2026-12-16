@@ -1,5 +1,26 @@
-<!-- sancak:6ea0ef34b898e9d938fc6607da417096f3f3c4b16e61f0731120fcb48bab4ce1 -->
+<!-- sancak:f50cff1acf837b22793b600c1e4d1cb44e17a6228cbdb4f830d985cc9d398fb5 -->
 # Diyarın kurumları
+
+## Hanedan katmanları
+
+| Katman | Ün eşiği |
+| --- | --- |
+| 0 | 0 |
+| 1 | 60 |
+| 2 | 180 |
+| 3 | 450 |
+| 4 | 1100 |
+| 5 | 2600 |
+| 6 | 6000 |
+
+## Kılık ve pazar
+
+| Kılık | Alış çarpanı | Satış çarpanı | Karşılanma |
+| --- | --- | --- | --- |
+| Pejmürde | 1 | 0.94 | Seni bir dilenci ya da kaçak sanıyorlar. Muhafızlar sorguya çeker, tüccarlar malını ucuza ister. |
+| Sade | 1 | 1 | Kalabalığa karışan sıradan bir yolcu gibisin. Kimse dönüp bakmıyor. |
+| Temiz giyimli | 1.03 | 1 | Varlıklı bir yolcu sanılıyorsun. Hancılar güler yüzlü, fiyatlar biraz yukarıda. |
+| Soylu kılıklı | 1.06 | 1.02 | Bir bey gibi görünüyorsun. Kapılar açılır, başlar eğilir; tüccarlar fiyatı ona göre söyler. Gizlenmek zor. |
 
 ## Fermanlar
 
@@ -73,4 +94,4 @@
 | Büyük göç | Çadır bezi getir | Göçmenlere yurt kur |
 | Kuraklık | Su arklarını onar | Kuyu açtır |
 
-**Oyun kodu** · [council](https://github.com/theomgdev/sancak/blob/main/src/sim/council.js) · [fief](https://github.com/theomgdev/sancak/blob/main/src/sim/fief.js) · [endowment](https://github.com/theomgdev/sancak/blob/main/src/sim/endowment.js) · [homestead](https://github.com/theomgdev/sancak/blob/main/src/sim/homestead.js) · [pacts](https://github.com/theomgdev/sancak/blob/main/src/sim/pacts.js) · [crises](https://github.com/theomgdev/sancak/blob/main/src/sim/crises.js)
+**Oyun kodu** · [player](https://github.com/theomgdev/sancak/blob/main/src/sim/player.js) · [attire](https://github.com/theomgdev/sancak/blob/main/src/sim/attire.js) · [council](https://github.com/theomgdev/sancak/blob/main/src/sim/council.js) · [fief](https://github.com/theomgdev/sancak/blob/main/src/sim/fief.js) · [endowment](https://github.com/theomgdev/sancak/blob/main/src/sim/endowment.js) · [homestead](https://github.com/theomgdev/sancak/blob/main/src/sim/homestead.js) · [pacts](https://github.com/theomgdev/sancak/blob/main/src/sim/pacts.js) · [crises](https://github.com/theomgdev/sancak/blob/main/src/sim/crises.js)
