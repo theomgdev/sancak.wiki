@@ -1,7 +1,53 @@
-<!-- sancak:744830073ba85be3350f2dd21075f71fc06b0d1951c8ec5a17445de37a4eee56 -->
+<!-- sancak:30f26dd60d0c5a4f4bb428d470c5fce6d915119d3698007c566deb89bfeceeef -->
 # Takvim, kültürler ve inanç
 
 Bir yıl 84 gün. Bayramın başlangıcı kendi mevsiminin günüdür. Her şehirde ayrıca haftalık pazar kurulur.
+
+## Sefer saati
+
+Bir eyleme karar vermeden menüde geçirdiğin süre seferden düşmez. Atla yalnızca geçiş çizimini kapatır. Gece yarısını aşarsan ücret, pazar, iyileşme ve görev süreleri de yeni güne geçer. Yoldaşlar yürüyerek, görevlerini yaparak ve katıldıkları savaşlarla gelişir.
+
+| İş | Sefer süresi |
+| --- | --- |
+| Berber | 1 saat |
+| Hamam | 2 saat |
+| Sıcak taş | 1 saat |
+| Şifahane | 3 saat |
+| Kitap | 6 saat |
+| Bayram | 3 saat |
+| Kefaret | 1 saat |
+| Ocak | 30 dakika |
+| Eritme | 30 dakika |
+| Dövme | 2 saat |
+| Zırh | 3 saat |
+| Talim | 2 saat |
+| İnceleme | 2 saat |
+| Kısa mola | 30 dakika |
+| Meydan savaşı | 1 saat |
+| Köy baskını | 4 saat |
+| Türkü | 3 saat |
+| Han odası ve köy molası | 12 saat |
+| Tam gün dinlenme | 24 saat |
+| Dua | 30 dakika |
+| Adak | 30 dakika |
+| Divan | 2 saat |
+| Beylere ziyafet | 5 saat |
+| Dalyan | 2 saat |
+| İyilik | 1 saat |
+| Zar | 15 dakika |
+| Yüksek masa | 30 dakika |
+| İnce duvar | 30 dakika |
+| İkram | 1 saat |
+| Şölen | 4 saat |
+| Gece gezisi | 4 saat |
+| Tarla | 8 saat |
+| Ağıl | 3 saat |
+| Gece işi | 2 saat |
+| Geceye eşlik | 4 saat |
+| Dilenme | 6 saat |
+| Aileye yardım | 6 saat |
+
+Yaralılar iyileşene kadar kalırsan gece yarısında durumları yeniden değerlendirilir. En çok 10 gün kalırsın. Turnuva tur sayısına, deniz seferi rotaya ve havaya, köprü onarımı günün saatine bağlıdır.
 
 ## Bozkır · Gök Yolu
 
@@ -80,4 +126,4 @@ Taş Halka · Taş Okuyucu · Taş Çemberin Yemini
 | Tepe Ateşi | Bahar | 1 | 3 | Baharın ilk günü tepelerde ateşler yanar, sürüler iki ateşin arasından geçirilir. |
 | Sis Gecesi | Güz | 19 | 2 | Sis indiğinde ocak başında eski hikâyeler anlatılır; en iyi anlatana bir boynuz kadeh verilir. |
 
-**Oyun kodu** · [cultures](https://github.com/theomgdev/sancak/blob/main/src/data/cultures.js) · [faith](https://github.com/theomgdev/sancak/blob/main/src/sim/faith.js) · [sagas](https://github.com/theomgdev/sancak/blob/main/src/data/sagas.js)
+**Oyun kodu** · [cultures](https://github.com/theomgdev/sancak/blob/main/src/data/cultures.js) · [faith](https://github.com/theomgdev/sancak/blob/main/src/sim/faith.js) · [time](https://github.com/theomgdev/sancak/blob/main/src/sim/time.js) · [sagas](https://github.com/theomgdev/sancak/blob/main/src/data/sagas.js)
