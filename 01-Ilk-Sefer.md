@@ -1,4 +1,4 @@
-<!-- sancak:edccd38ce4b761c3ce273b253c86a554cc383fe3ae35f39b0c0b10dabce7c941 -->
+<!-- sancak:2a6361c25daa107856736e7df9476797b03cca2485aa35e930115715f0ad2aa5 -->
 # İlk sefer ve kumandalar
 
 ## Kapıdaki ilk sabah
@@ -15,6 +15,9 @@ Karakterini ve yolunu seç. Destan öğrenirken daha hafif ücret ve kayıp geti
 | Tuş | İş |
 | --- | --- |
 | Boşluk | Zamanı durdur veya sürdür |
+| 1 / 2 / 3 | Haritada zamanı 1×, 3× veya 8× hızla ilerlet |
+| T | Beklemeye başla veya beklemeyi bitir |
+| F5 | Seferi kaydet |
 | F / M / H | Bölüğe dön, atlası değiştir, manzarayı seyret |
 | C / P / I | Karakter, bölük, envanter |
 | Q / N | Görevler ve ansiklopedi |
