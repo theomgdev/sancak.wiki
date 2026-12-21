@@ -1,4 +1,4 @@
-<!-- sancak:0d6fdb207c202466a062766e3d80ce76f8d1516c57ff575f4719095953eb9d5c -->
+<!-- sancak:c9a01b4e219ebbf6a37d7fd7b54d1eab69c9254fb59cf056e7172c8d1ddc992c -->
 # Geliştirme, test ve Wiki yayını
 
 ## İlk değişiklik
@@ -9,7 +9,7 @@ Depoyu klonla, kök dizinde `python -m http.server 8000 --bind 127.0.0.1` çalı
 | --- | --- |
 | Simülasyon | [Geliştirici için kod haritası](https://github.com/theomgdev/sancak/wiki/Kod) tablosunda kuralın sahibi ve testler. Günlük iş için Sim.daily, kısa adımlar için Sim.advance. |
 | Kayıt | save.js paketleme ve geri açma, archive.js dosya önizlemesi. Eski kayıtta alan eksikse güvenli başlangıç değeri kullan. |
-| Çizim | [Çizim atölyesi](https://theomgdev.github.io/sancak/tools/studio.html). Aynı tohum, dil, kare ve çözünürlükte karşılaştır. Çizim rastgeleliği simülasyonu ilerletmemeli. |
+| Çizim | [Çizim atölyesi](https://sancak.cahitkarahan.com/tools/studio.html). Aynı tohum, dil, kare ve çözünürlükte karşılaştır. Çizim rastgeleliği simülasyonu ilerletmemeli. |
 | Arayüz | Türkçe ve İngilizce, klavye, küçük pencere, azaltılmış hareket ve Canvas. Kapanışta dinleyici ve animasyonları temizle. |
 | Çevrimdışı oyun | Kök sw.js ve tools/stamp.mjs. Yeni bir kaynak türü eklediğinde kapsama al. Farklı sürümleri karıştırmadan güncelle. |
 
